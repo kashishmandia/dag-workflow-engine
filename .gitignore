@@ -1,0 +1,15 @@
+# Python internals
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Mac OS junk
+.DS_Store
